@@ -1,0 +1,1 @@
+Ejercicio: Crea un sistema de sincronización de datos que descargue información de múltiples APIs, la procese, y la guarde localmente. Implementa reintentos automáticos en caso de fallos, logging detallado de progreso, y manejo de timeouts. Compara la implementación usando callbacks vs Promises vs async/await.
